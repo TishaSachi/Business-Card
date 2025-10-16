@@ -1,0 +1,41 @@
+body{
+    margin:20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.prof-img{
+    width: 250px;
+   
+}
+
+.card{
+    background: #14213d;
+    display: flex;
+    text-align: center;
+    margin: 0 auto;
+    width:600px;
+    border-bottom: 10px solid #fca311;
+    border-radius: 10px;
+    padding: 20px;
+    justify-content: space-around;
+    color: #ffffff;
+    transition: all 0.3s ease;
+
+}
+
+.details{
+    margin: auto;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Slight lift */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6); /* Nice shadow */
+    cursor: pointer; /* Change cursor on hover */
+}
+
+
+
+.card:hover .details {
+    transform: translateY(-3px);
+    color: #fca311; /* change text color to accent on hover */
+}
